@@ -1,0 +1,1 @@
+Assets locais do jogo. Adicione aqui modelos GLB, texturas, áudio e cenários licenciados.
